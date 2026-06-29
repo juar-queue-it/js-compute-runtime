@@ -1,14 +1,12 @@
 # Changelog
 
-## [3.44.0](https://github.com/fastly/js-compute-runtime/compare/v3.43.1...v3.44.0) (2026-06-29)
+## 3.44.0 (2026-06-29)
 
-
-### Features
+### Added
 
 * update StarlingMonkey ([#1500](https://github.com/fastly/js-compute-runtime/issues/1500)) ([0f9a752](https://github.com/fastly/js-compute-runtime/commit/0f9a75247e17d150d703fcd33a0c75293a934a5a))
 
-
-### Bug Fixes
+### Fixed
 
 * Allow 0 ttl for responses ([#1498](https://github.com/fastly/js-compute-runtime/issues/1498)) ([0f57a9b](https://github.com/fastly/js-compute-runtime/commit/0f57a9b14a96c8009675cf7e99c9b7137e190a57))
 * reset SDK state between requests ([#1488](https://github.com/fastly/js-compute-runtime/issues/1488)) ([e85b966](https://github.com/fastly/js-compute-runtime/commit/e85b966ec41f50fe46cf966dcd106ee564bb4e2c))
